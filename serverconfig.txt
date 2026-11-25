@@ -19,7 +19,7 @@ seed=
 port=7777
 maxplayers=8
 password=
-upnp=1
+upnp=0
 #  secure=1 enables anti-cheat protection
 secure=1
 
