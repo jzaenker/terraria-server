@@ -1,3 +1,77 @@
+Version 1.4.6.1 Changes -------------------------------------------------------------------------------------------
+
+I. Bug Fixes
+
+- This version is compatible with 1.4.6
+- Fixed Steam related crash when opening multiplayer menu and selecting a player.
+- Fixed Linux Server not starting due to missing libraries.
+
+
+Version 1.4.6 Changes -------------------------------------------------------------------------------------------
+
+I. Added Crossplay!
+
+- Redesigned UI for Multiplayer on PC.
+- Join or invite your Steam friends from in-game without opening the overlay.
+  - See any local network games appear, ready to join.
+  - See your list of dedicated servers and their world info.
+- New cross-platform Multiplayer on Console.
+  - As before, see and join your platform friends online.
+  - Now you can also host and join with any other platform on your local network.
+  - Added support for joining dedicated servers online from Xbox and PlayStation.
+- Join cross-platform multiplayer games hosted on PC, Xbox, PlayStation, Switch, Google, and Apple over the local Wi-Fi.
+- Added IP address visibility to the Passwords Visible/Shown setting to reduce the chances of doxing yourself.
+
+II. Content Changes & Additions
+
+- Added "creepy crawlies" seed, to increase the amount of spider caves.
+- "Arachnophobia" seed no longer contains spider caves, regardless of the number of active seeds. Additionally, spider like enemies (Wall Creeper, Black Recluse, Jungle Creeper, Blood Crawler) will no longer spawn.
+- Reverted a specific wall drawing method used by builders to its 1.4.4.9 behaviour.
+- When items stack in the world, smaller stacks are now absorbed by larger stacks rather than the other way round.
+
+III. Balance Changes
+
+- Gem Staff shots that can home now stop homing if they become hostile (e.g. being reflected)
+- Reduced distressed pal defense to 0. They now take 5 damage from contact hits (as intended) and full damage from projectiles.
+- Armored Skeleton's "Heavy" variant's health now scales with difficulty (800 in Expert, 1200 in Master).
+- Cobwhip's spider, Cool Whip's snowflake and Constellation's stars can no longer (re)apply whip tags (Possession's whip copies still can).
+
+IV. Bug Fixes
+
+- Fixed Pyroclastic Stone side strikes damage only scaling with melee, not ranged.
+- Fixed Lucky Coin only dropping 1 coin for projectile hits.
+- Fixed a visual issue with Chlorophyte Leaf Crystal shots.
+- Fixed Explosive Bullets only hitting up to 2 enemies when exploding.
+- Fixed Javelin, Bone Javelin and Daybreak not rotating properly when held facing to the right on Mannequins.
+- Fixed Sky Dragon's Fury glowmask not being properly rotated.
+- Fixed Kraken still unlocking the Robbing the Grave achievement after being moved to Duke Fishron.
+- Fixed all instances of Jack O' Lantern being misspelled.
+- Fixed Blood Moon Monolith not working on Retro lighting when equipped rather than placed.
+- Fix hoppers destroying platinum coins if a chest already contains a full stack of them.
+- Fixed Possession's eye beams being flagged as melee.
+- Fixed Ale Tosser's projectiles still being flagged as melee.
+- Fixed minions desyncing when exiting and then re-joining a server.
+- Fixed lava dusts randomly spawning in the lower region of the screen.
+- Fixed For The Worthy's trees and pot bombs not dealing damage to players in single player.
+- Fixed several weapons (e.g. Sky Dragon's Fury alt-fire) not working properly in multiplayer.
+- Fixed Party Girl's free cake not syncing properly.
+- Fixed Water Bolts interacting with tiles that have been drained of lava as if they still contain it.
+- Fixed Stardust Guardian causing other minions to needlessly reposition.
+- Fixed Lightning Strike's (the weapon) sounds being muted when indoors.
+- Fixed some inconsistencies with certain invasion enemies (not) counting towards invasion progress or playing invasion music.
+- Fixed a server crash caused by rapidly connecting clients.
+- Fixed Aether stars not showing in front of tiles.
+- Fixed carried sentries bouncing up and down when walking up tiles with certain transformation mounts.
+- Fixed Rainbow Phasesaber not receiving the 1.5x damage bonus when thrown.
+- Fixed Stardust Dragon not properly deleting its segments when losing them.
+- Fixed the Old One's Army event potentially ending once Betsy is near-death rather than actually dead.
+- Fixed items animating with the wrong position for one frame after swapping.
+- Fixed Paladin's shield activating on instant-kills.
+- Fixed Nettle Burst and Crystal Vile Shard's armor penetration cascading along the weapon's length. Every piece now has the same armor penetration.
+- Fixed armor penetrating weapons and accessories applying their bonus twice when combined with whip procs or Snapping Stone and its tinkers.
+- Fixed the Last Prism beams expiring after 60 seconds of continuous use.
+
+
 Version 1.4.5.8 Changes -------------------------------------------------------------------------------------------
 
 I. Content Changes & Additions
