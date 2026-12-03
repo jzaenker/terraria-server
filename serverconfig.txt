@@ -20,8 +20,9 @@ port=7777
 maxplayers=8
 password=
 upnp=0
-#  secure=1 enables anti-cheat protection
-secure=1
+#  secure=1 enables anti-cheat protection. Disabled: it kicked legit players
+#  for "Projectile spam" (e.g. with fast-firing weapons).
+secure=0
 
 motd=Welcome to the Terraria server!
 language=en/US
